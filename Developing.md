@@ -44,11 +44,16 @@ A JavaScript library used to store global state. It is particularly useful along
      * Node comes with npm (Node Package Manager), which we will use for managing our dependencies.
      * The commands `node -v` and `npm -v` will return the version numbers of Node and npm respectively. 
        * Make sure both commands run successfully. If they don't, make sure node and npm are in your system path configuration.
-2. Install dependencies
+2. Ensure Git is install on your computer. See: https://git-scm.com/
+3. Clone the repository and `cd` into it
+    ```
+    git clone https://github.com/scribear/ScribeAR.github.io && cd ScribeAR.github.io
+    ```
+4. Install dependencies
     ```
     npm install
     ```
-3. Start up your local instance. This will start the development server and automatically update the page when you make changes.
+5. Start up your local instance. This will start the development server and automatically update the page when you make changes.
     ```
     npm start
     ```
@@ -146,3 +151,7 @@ The application is containerized using Docker. Here's how you can build and run 
     * Push to the `master` or `staging` branch
     * Push with tag in the form `v*.*.*`
   * Images are tagged with pull request id, branch, and Github tags.
+
+# Additional Notes
+
+* Checkout the `/Readme` folder in the repository for some more notes regarding development.
