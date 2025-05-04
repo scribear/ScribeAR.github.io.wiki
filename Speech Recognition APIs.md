@@ -10,6 +10,10 @@ Requires a key and region authentication. It is run asynchronously so we use "Re
 
 StreamText is a website that we actually just render with an Iframe. There is almost no coding involved and because it uses an Iframe, there is also very little communication possible. Anyone looking to help with streamtext would probably need to get comfortable with XML requests.
 
+# ScribeAR Server
+
+A backend server that provides self hosted transcriptions using a variety of speech recognition implementations. It also enables [Kiosk Mode](https://github.com/scribear/ScribeAR.github.io/wiki/Deployment#Kiosk-Mode), a feature to allow other users to receive synced transcriptions on their own devices by scanning a QR code. Check out https://github.com/scribear/ScribeAR-NodeServer to learn more.
+
 # Whisper
 
 An implementation of Open AI's Whisper speech recognition model running inside the browser.
