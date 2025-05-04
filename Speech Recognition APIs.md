@@ -12,7 +12,7 @@ StreamText is a website that we actually just render with an Iframe. There is al
 
 # ScribeAR Server
 
-A backend server that provides self hosted transcriptions using a variety of speech recognition implementations. It also enables [Kiosk Mode](https://github.com/scribear/ScribeAR.github.io/wiki/Deployment#Kiosk-Mode), a feature to allow other users to receive synced transcriptions on their own devices by scanning a QR code. Check out https://github.com/scribear/ScribeAR-NodeServer to learn more.
+A backend server that provides self hosted transcriptions using a variety of speech recognition implementations. It also enables [Kiosk Mode](https://github.com/scribear/ScribeAR.github.io/wiki/Deployment#Kiosk-Mode), a feature to allow other users to receive synced transcriptions on their own devices by scanning a QR code. See [Connecting From Frontend](https://github.com/scribear/ScribeAR-NodeServer/wiki/Connecting-From-Frontend) for how to connect to ScribeAR server. Check out https://github.com/scribear/ScribeAR-NodeServer to learn more about the backend.
 
 # Whisper
 
