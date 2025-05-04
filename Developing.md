@@ -37,7 +37,7 @@ A JavaScript library used to store global state. It is particularly useful along
 * Keep in mind that Redux cannot be used directly in React class components. As a workaround, Captions (functional component) gets global state from Redux and passes it down to Recognition (class component) as props.
 * [This video](https://www.youtube.com/watch?v=CVpUuw9XSjY) is a great resource for learning Redux in conjunction with React. Everything I know about Redux came from this video, so obviously I'm still at a beginner level with it. Still, the video covers everything you need to know to understand how the site currently uses Redux for global state. Use the video to try to understand what is going on in Options and its child components. Options does not invoke Redux but it does pass functions to its children to be used by Redux.
 
-# Prerequisites
+# Setup
 
 1. Ensure Node.js and npm are installed on your computer.
      * Download from: https://nodejs.org/en.
