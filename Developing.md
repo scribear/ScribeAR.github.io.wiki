@@ -105,3 +105,21 @@ Here are some relevant files worth knowing about. These files are present in any
   * `App.tsx`
     * The root component for React. 
   * All components are stored in `src/components` and most of the code you write is somewhere in here.
+* `Dockerfile`
+  * Defines how to build a Docker container for the application
+* `nginx.conf`
+  * Configures Nginx in the Docker container to serve the application
+
+# Containerization
+
+The application is containerized using Docker. Here's how you can build and run the container locally.
+
+1. Ensure Docker is installed on your computer. See https://www.docker.com/.
+2. Build the Docker container locally and give it the `scribear-frontend` tag.
+    ```
+    docker build -t scribear-frontend .
+    ```
+3. Run the Docker container and expose port `8080`.
+    ```
+    docker run -p 8080:80 scribear-frontend
+    ```
