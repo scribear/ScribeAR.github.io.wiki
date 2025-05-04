@@ -123,3 +123,26 @@ The application is containerized using Docker. Here's how you can build and run 
     ```
     docker run -p 8080:80 scribear-frontend
     ```
+
+# Github Actions
+
+* Publish Version
+  * Deploys the frontend to https://scribear.illinois.edu/ as a new version
+  * Triggers:
+    * On demand
+      * Requires 5 digit version number
+
+* Deploy
+  * Deploys the frontend to https://scribear.illinois.edu/
+  * Triggers:
+    * On demand
+    * Push to the `master` branch
+
+* Docker
+  * Builds the frontend Docker container and pushes to Dockerhub
+  * Triggers:
+    * On demand
+    * Pull request
+    * Push to the `master` or `staging` branch
+    * Push with tag in the form `v*.*.*`
+  * Images are tagged with pull request id, branch, and Github tags.
