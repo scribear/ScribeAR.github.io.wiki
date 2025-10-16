@@ -14,10 +14,6 @@ For best practices on a Linux machine:
     * On the user account without admin access, run:
     ```
     mkdir -p ~/.config/autostart
-    ````
-    * Copy the autostart script to the ~/.config/autostart/ directory
-    * Run the following command to write to the file
-    ```
     nano ~/.config/autostart/kioskmode.desktop
     ```
     * Paste the following code into ~/.config/autostart/kioskmode.desktop
