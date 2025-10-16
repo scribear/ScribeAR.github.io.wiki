@@ -51,3 +51,5 @@ If you have ScribeAR node server running, ScribeAR can be deployed in kiosk mode
     ```
     http://127.0.0.1:8080/?mode=kiosk&kioskServerAddress=192.168.0.10:8888&sourceToken=QMLPrdXwDXOdOymsvdisNg==&scribearURL=http://192.168.0.10:8080
     ```
+
+To set up your machine to run ScribeAR in Kiosk mode, see [Kiosk Mode Set Up](https://github.com/scribear/ScribeAR.github.io/wiki/Kiosk-Mode-Set-Up)
